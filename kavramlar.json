@@ -4,119 +4,119 @@
     "terim": "DNS",
     "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "DNS, alan adlarını IP adreslerine dönüştüren sistemdir. İnternet sitelerine IP adreslerini ezberlemeden erişmemizi sağlar.",
-    "ornek": "api.okul.edu.tr adresine girdiğimizde DNS, bu adresin karşılığı olan IP adresini bulur ve ilgili sunucuya ulaşmamızı sağlar."
+    "tanim": "DNS alan adlarının karşılık geldiği IP adreslerini bulmamızı sağlar. IP adresini bilmeden de alan adlarını kullanarak internet sitelerine erişmeyi mümkün kılar.",
+    "ornek": "boysisders.bozok.edu.tr adresinin IP adresine çevrilmesi ve sunucuya bağlanılması."
   },
   {
     "id": 2,
     "terim": "HTTP",
     "ingilizce": "Hypertext Transfer Protocol",
     "hafta": 3,
-    "tanim": "HTTP, istemci ile sunucu arasında istek ve yanıt yoluyla veri alışverişi yapılmasını sağlayan protokoldür.",
-    "ornek": "Bir web sitesine girdiğimizde tarayıcı sunucuya HTTP isteği gönderir. Sunucu da ilgili sayfayı veya veriyi yanıt olarak gönderir."
+    "tanim": "HTTP istemci ile sunucu arasında veri alışverişini sağlayan bir iletişim protokolüdür.",
+    "ornek": "boysisders.bozok.edu.tr adresine girdiğimizde tarayıcının sunucuya bir istek göndermesi ve sunucudan bu isteğe cevap gelmesi"
   },
   {
     "id": 3,
     "terim": "HTTP durum kodu",
     "ingilizce": "HTTP Status Code",
     "hafta": 3,
-    "tanim": "HTTP durum kodları, sunucuya gönderilen isteğin sonucunu bildiren üç haneli kodlardır.",
-    "ornek": "İstek başarılı olduğunda 200, sayfa bulunamadığında 404, sunucuda bir hata oluştuğunda ise 500 durum kodu dönebilir."
+    "tanim": "HTTP durum kodları sunucuya gönderilen isteğin sonucunu bildiren üç haneli kodlardır.",
+    "ornek": "İstek başarılı olduğunda 200 sayfa bulunamadığında 404 gibi durum kodlarının dönmesi"
   },
   {
     "id": 4,
     "terim": "Commit",
     "ingilizce": "Commit",
     "hafta": 4,
-    "tanim": "Commit, Git üzerinde hazırlanan değişikliklerin bir kayıt noktası olarak kaydedilmesini sağlayan işlemdir.",
-    "ornek": "git add app.js komutuyla değişiklikleri hazırlayıp git commit -m \"Giriş hatası düzeltildi\" komutuyla kaydedebiliriz. Böylece değişiklik geçmişini takip edebiliriz."
+    "tanim": "Commit Git üzerinde hazırlanan değişikliklerin kaydedilmesini ve proje geçmişinin takip edilmesini sağlayan işlemdir.",
+    "ornek": "git add kavramlar.json komutuyla değişiklikleri hazırlayıp git commit -m \"Kavramlar güncellendi\" komutuyla kaydedebiliriz"
   },
   {
     "id": 5,
     "terim": "Dal",
     "ingilizce": "Branch",
     "hafta": 4,
-    "tanim": "Branch, Git üzerinde ana kodu etkilemeden yeni özellikler geliştirmemizi veya değişiklikler yapmamızı sağlayan geliştirme dalıdır.",
-    "ornek": "git checkout -b feat/login komutuyla yeni bir dal oluşturarak giriş özelliğini ana kodu değiştirmeden geliştirebiliriz."
+    "tanim": "Branch Git üzerinde farklı geliştirme çalışmalarını ana daldan bağımsız olarak yürütmemizi sağlayan bir yapıdır.",
+    "ornek": "git checkout -b tasarim komutuyla yeni bir dal oluşturup o dala geçiş yapılması"
   },
   {
     "id": 6,
     "terim": "Semantik HTML",
     "ingilizce": "Semantic HTML",
     "hafta": 5,
-    "tanim": "Semantik HTML, içeriğin amacını ve anlamını belirten HTML etiketlerinin kullanılmasıdır. Sayfa yapısının daha anlaşılır olmasını sağlar.",
-    "ornek": "Bir web sitesinde üst bölüm için <header>, ana içerik için <main> ve alt bölüm için <footer> etiketlerini kullanabiliriz."
+    "tanim": "Semantik HTML sayfadaki içeriklerin anlamına ve görevine uygun HTML etiketlerinin kullanılmasıdır. Sayfanın yapısının daha anlaşılır olmasını sağlar.",
+    "ornek": "Bir web sayfasının üst bölümünde <header> ana içeriğinde <main> ve alt bölümünde <footer> etiketlerinin kullanılması."
   },
   {
     "id": 7,
     "terim": "Flexbox",
     "ingilizce": "Flexible Box Layout",
     "hafta": 5,
-    "tanim": "Flexbox, HTML elemanlarını yatay veya dikey olarak hizalamamızı sağlayan tek boyutlu bir CSS yerleşim modelidir.",
-    "ornek": "Bir menüde elemanları yan yana yerleştirmek için display: flex, aralarında boşluk bırakmak için gap özelliğini kullanabiliriz."
+    "tanim": "Flexbox HTML elemanlarını yatay veya dikey olarak düzenlememizi ve hizalamamızı sağlayan tek boyutlu bir CSS yerleşim modelidir.",
+    "ornek": "Bir menüde display: flex ile elemanları yan yana yerleştirip gap ile aralarında boşluk bırakabiliriz."
   },
   {
     "id": 8,
     "terim": "Grid",
     "ingilizce": "CSS Grid Layout",
     "hafta": 5,
-    "tanim": "CSS Grid, HTML elemanlarını satır ve sütunlar halinde düzenlememizi sağlayan iki boyutlu bir CSS yerleşim modelidir.",
-    "ornek": "Bir ürün listesini üç eşit sütuna ayırmak için display: grid ve grid-template-columns: repeat(3, 1fr) özelliklerini kullanabiliriz."
+    "tanim": "CSS Grid HTML elemanlarını satır ve sütunlar halinde düzenlememizi sağlayan iki boyutlu bir CSS yerleşim modelidir.",
+    "ornek": "Bir web sitesindeki kartların üç sütun halinde yerleştirilmesi."
   },
   {
     "id": 9,
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
-    "tanim": "DOM, HTML belgesinin ağaç yapısında temsil edilmesidir. JavaScript ile sayfanın içeriğine erişmemizi ve içeriği değiştirmemizi sağlar.",
-    "ornek": "document.querySelector(\"#durum\").textContent = \"Bağlandı\"; koduyla sayfayı yenilemeden bir HTML elemanının metnini değiştirebiliriz."
+    "tanim": "DOM HTML belgesinin ağaç yapısında temsil edilmesidir. JavaScript ile sayfadaki elemanlara erişmemizi ve bu elemanlar üzerinde değişiklik yapmamızı sağlar.",
+    "ornek": "Web sayfasındaki başlığın JavaScript kullanılarak sayfa yenilenmeden değiştirilmesi."
   },
   {
     "id": 10,
     "terim": "Olay dinleyicisi",
     "ingilizce": "Event Listener",
     "hafta": 6,
-    "tanim": "Olay dinleyicisi, tıklama veya klavye tuşuna basma gibi olaylar gerçekleştiğinde belirli bir fonksiyonun çalışmasını sağlar.",
-    "ornek": "button.addEventListener(\"click\", () => { alert(\"Butona tıklandı\"); }); koduyla butona tıklandığında ekrana mesaj gösterebiliriz."
+    "tanim": "Olay dinleyicisi bir olay gerçekleştiğinde belirli bir fonksiyonun çalışmasını sağlar.",
+    "ornek": "Bir butona tıklandığında ekrana mesaj gösterilmesi."
   },
   {
     "id": 11,
     "terim": "JSON",
     "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
-    "tanim": "JSON, verileri saklamak ve farklı sistemler arasında aktarmak için kullanılan, okunabilir ve metin tabanlı bir veri formatıdır.",
-    "ornek": "Bir öğrencinin bilgilerini {\"ad\": \"Emir\", \"not\": 90} şeklinde JSON formatında saklayabilir veya sunucuya gönderebiliriz."
+    "tanim": "JSON verileri saklamak ve farklı sistemler arasında aktarmak için kullanılan metin tabanlı bir veri formatıdır.",
+    "ornek": "Kavramların isimlerini tanımlarını ve örneklerini kavramlar.json dosyasında saklıyorum."
   },
   {
     "id": 12,
     "terim": "Promise",
     "ingilizce": "Promise",
     "hafta": 7,
-    "tanim": "Promise, JavaScript'te asenkron bir işlemin gelecekteki sonucunu temsil eden nesnedir. Bekleme, başarı ve hata olmak üzere üç durumu vardır.",
-    "ornek": "Bir sunucudan veri alırken işlem başarılı olduğunda then(), hata oluştuğunda ise catch() metodunu kullanabiliriz."
+    "tanim": "Promise JavaScript'te asenkron bir işlemin sonucunu temsil eden nesnedir. Bekleme, başarıyla tamamlanma ve reddedilme olmak üzere üç durumu vardır.",
+    "ornek": "Bir sunucudan veri alırken işlem başarıyla tamamlandığında then() Promise reddedildiğinde ise catch() metodunun kullanılması."
   },
   {
     "id": 13,
     "terim": "Fetch API",
     "ingilizce": "Fetch API",
     "hafta": 7,
-    "tanim": "Fetch API, JavaScript ile sunucuya HTTP istekleri göndermemizi ve gelen yanıtları işlememizi sağlayan bir arayüzdür.",
-    "ornek": "fetch(\"https://api.okul.edu.tr/v1/notlar\").then(res => res.json()); koduyla sunucudan not bilgilerini JSON formatında alabiliriz."
+    "tanim": "Fetch API JavaScript ile HTTP istekleri göndermemizi ve bu isteklere gelen yanıtları işlememizi sağlayan bir arayüzdür.",
+    "ornek": "fetch('kavramlar.json') ile JSON dosyasına istek göndermek."
   },
   {
     "id": 14,
     "terim": "Bileşen",
     "ingilizce": "Component",
     "hafta": 9,
-    "tanim": "Bileşen, kullanıcı arayüzünü bağımsız ve tekrar kullanılabilir parçalara ayıran yapı taşıdır. Kendi görünümüne, durumuna ve girdilerine sahip olabilir.",
-    "ornek": "React'te DersKarti adlı bir bileşen oluşturarak <DersKarti akts={5} dersAdi=\"Web Teknolojileri\" /> şeklinde kullanabiliriz. Böylece aynı bileşenle farklı dersleri gösterebiliriz."
+    "tanim": "Bileşen kullanıcı arayüzünün bağımsız ve tekrar kullanılabilir parçalarından her biridir.",
+    "ornek": "Bir web sitesindeki menünün farklı sayfalarda aynı bileşen kullanılarak oluşturulması."
   },
   {
     "id": 15,
     "terim": "Durum",
     "ingilizce": "State",
     "hafta": 9,
-    "tanim": "State, bir bileşenin zaman içinde değişebilen verilerini ifade eder. Bu veriler güncellendiğinde arayüz de yeni verilere göre güncellenebilir.",
-    "ornek": "React'te veri yüklenirken isLoading değerini true olarak tutabiliriz. Veri geldiğinde setIsLoading(false) ile yüklenme göstergesini kaldırabiliriz."
+    "tanim": "State bir bileşenin zaman içinde değişebilen verilerini ifade eder. Bu veriler güncellendiğinde arayüz de yeni verilere göre güncellenebilir.",
+    "ornek": "Bir alışveriş sitesinde sepete ürün eklendiğinde ürün sayısının güncellenmesi."
   }
 ]
