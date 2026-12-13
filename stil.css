@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: system-ui, sans-serif;
     background-color: #f1f5f9;
     color: #334155;
 }
@@ -64,7 +64,7 @@ button {
 
 .kartlar {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 20px;
     padding: 20px;
     max-width: 1200px;
@@ -116,12 +116,6 @@ footer {
 
 footer p {
     margin: 5px 0;
-}
-
-@media (max-width: 900px) {
-    .kartlar {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
 @media (max-width: 600px) {
