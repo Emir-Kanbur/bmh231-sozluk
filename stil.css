@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+header {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 5px 0;
+}
+
+.arac-cubugu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dugmeler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 16px;
+    max-width: 100%;
+}
+
+button {
+    background-color: white;
+    color: #1e3a5f;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.dugmeler button:first-child {
+    background-color: #2563eb;
+    color: white;
+}
+
+.kartlar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.kart {
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    overflow-wrap: break-word;
+    line-height: 1.6;
+    min-width: 0;
+}
+
+.kart h2 {
+    color: #1e3a5f;
+    margin: 0;
+}
+
+.ingilizce {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.etiket {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.ornek {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 10px;
+}
+
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 900px) {
+    .kartlar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .kartlar {
+        grid-template-columns: 1fr;
+    }
+
+    .arac-cubugu input {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
