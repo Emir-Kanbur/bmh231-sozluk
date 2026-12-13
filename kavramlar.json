@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "State bir bileşenin zaman içinde değişebilen verilerini ifade eder. Bu veriler güncellendiğinde arayüz de yeni verilere göre güncellenebilir.",
     "ornek": "Bir alışveriş sitesinde sepete ürün eklendiğinde ürün sayısının güncellenmesi."
+  },
+  {
+    "id": 16,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "HTTPS HTTP protokolünün şifrelenmiş ve güvenli biçimidir.",
+    "ornek": "BOYSİS'e giriş yaparken kullanıcı adı ve parolanın HTTPS bağlantısı ile şifrelenerek gönderilmesi."
+  },
+  {
+    "id": 17,
+    "terim": "Birleştirme",
+    "ingilizce": "Merge",
+    "hafta": 4,
+    "tanim": "Merge, Git üzerinde farklı geliştirme dallarındaki değişikliklerin birleştirilmesini sağlayan işlemdir.",
+    "ornek": "git checkout main komutuyla ana dala geçip git merge tasarim komutuyla tasarim dalındaki değişiklikleri birleştirmek."
+  },
+  {
+    "id": 18,
+    "terim": "HTML",
+    "ingilizce": "Hypertext Markup Language",
+    "hafta": 5,
+    "tanim": "HTML web sayfalarının içeriğini ve temel yapısını oluşturmak için kullanılan bir işaretleme dilidir.",
+    "ornek": "Bir web sayfasının ana başlığını <h1> etiketiyle, açıklama paragraflarını ise <p> etiketiyle oluşturmak"
+  },
+  {
+    "id": 19,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "CSS HTML ile oluşturulan web sayfalarının görünümünü ve yerleşimini düzenlemek için kullanılan bir stil dili.",
+    "ornek": "İnternet sitesindeki kartların arka plan renginin ve yazı boyutunun ayarlanması"
+  },
+  {
+    "id": 20,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "API farklı yazılımların belirli kurallar üzerinden birbirleriyle iletişim kurmasını sağlayan bir arayüz.",
+    "ornek": "Bir hava durumu uygulamasının sıcaklık bilgilerini başka bir sistemden alması."
+  },
+  {
+    "id": 21,
+    "terim": "Render",
+    "ingilizce": "Rendering",
+    "hafta": 10,
+    "tanim": "Render verilerin ve şablonların birleşerek HTML içeriğinin oluşturulması.",
+    "ornek": "Bir alışveriş sitesindeki ürün bilgilerinden ürün kartlarının oluşması."
+  },
+  {
+    "id": 22,
+    "terim": "Meta-framework",
+    "ingilizce": "Meta-framework",
+    "hafta": 10,
+    "tanim": "Meta-framework mevcut bir frontend framework üzerine kurulan ve web geliştirmeyi kolaylaştıran ek özellikler sunan yapıdır.",
+    "ornek": "React ile geliştirilen bir projede sayfa yönlendirmeleri için Next.js kullanılması."
+  },
+  {
+    "id": 23,
+    "terim": "Next.js",
+    "ingilizce": "Next.js",
+    "hafta": 10,
+    "tanim": "Next.js React tabanlı bir meta-framework.",
+    "ornek": "Bir alışveriş sitesindeki ürün sayfalarının sunucu tarafında oluşturulması."
+  },
+  {
+    "id": 24,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Routing sunucuya gelen isteklerin adresine ve istek türüne göre ilgili işleme yönlendirilmesini sağlar.",
+    "ornek": "/ogrenciler adresine gelen GET isteğinde öğrenci listesinin döndürülmesi."
+  },
+  {
+    "id": 25,
+    "terim": "Ara katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Middleware sunucuya gelen isteklerin işlenmesi sırasında araya girerek belirli işlemlerin yapılmasını sağlayan yapıdır.",
+    "ornek": "Bir kullanıcının profil sayfasına erişmeden önce giriş yapıp yapmadığının kontrol edilmesi."
   }
 ]
