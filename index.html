@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMH231 Kavram Sözlüğü</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+
+<body>
+    <header>
+        <h1>BMH231 Kavram Sözlüğü</h1>
+        <p>Web Programlama dersinde öğrenilen temel kavramlar.</p>
+        <p>Emir Kanbur</p>
+    </header>
+
+    <div class="arac-cubugu">
+        <label for="arama">Kavram ara:</label>
+        <input type="search" id="arama" placeholder="Kavram adı...">
+
+        <div class="dugmeler">
+            <button type="button">Tümü</button>
+            <button type="button">Hafta 3</button>
+            <button type="button">Hafta 4</button>
+            <button type="button">Hafta 5</button>
+            <button type="button">Hafta 6</button>
+            <button type="button">Hafta 7</button>
+            <button type="button">Hafta 8</button>
+            <button type="button">Hafta 9</button>
+            <button type="button">Hafta 10</button>
+            <button type="button">Hafta 11</button>
+        </div>
+    </div>
+
+    <main class="kartlar">
+        <article class="kart">
+            <h2>DNS</h2>
+            <p class="ingilizce">Domain Name System</p>
+            <p class="etiket">Hafta 3</p>
+            <p>
+                DNS alan adlarının karşılık geldiği IP adreslerini bulmamızı sağlar.
+                IP adresini bilmeden de alan adlarını kullanarak internet sitelerine
+                erişmeyi mümkün kılar.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> boysisders.bozok.edu.tr adresinin IP adresine
+                çevrilmesi ve sunucuya bağlanılması.
+            </p>
+        </article>
+        <article class="kart">
+            <h2>HTTP</h2>
+            <p class="ingilizce">Hypertext Transfer Protocol</p>
+            <p class="etiket">Hafta 3</p>
+            <p>
+                HTTP istemci ile sunucu arasında veri alışverişini sağlayan
+                bir iletişim protokolüdür.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> boysisders.bozok.edu.tr adresine
+                girdiğimizde tarayıcının sunucuya bir istek göndermesi ve
+                sunucudan bu isteğe cevap gelmesi
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Commit</h2>
+            <p class="ingilizce">Commit</p>
+            <p class="etiket">Hafta 4</p>
+            <p>
+                Commit Git üzerinde hazırlanan değişikliklerin kaydedilmesini ve
+                proje geçmişinin takip edilmesini sağlayan işlemdir.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> git add kavramlar.json komutuyla
+                değişiklikleri hazırlayıp git commit -m "Kavramlar güncellendi"
+                komutuyla kaydedebiliriz
+            </p>
+        </article>
+        <article class="kart">
+            <h2>Semantik HTML</h2>
+            <p class="ingilizce">Semantic HTML</p>
+            <p class="etiket">Hafta 5</p>
+            <p>
+                Semantik HTML sayfadaki içeriklerin anlamına ve görevine
+                uygun HTML etiketlerinin kullanılmasıdır. Sayfanın yapısının
+                daha anlaşılır olmasını sağlar.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Bir web sayfasının üst bölümünde
+                &lt;header&gt; ana içeriğinde &lt;main&gt; ve alt bölümünde
+                &lt;footer&gt; etiketlerinin kullanılması.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Flexbox</h2>
+            <p class="ingilizce">Flexible Box Layout</p>
+            <p class="etiket">Hafta 5</p>
+            <p>
+                Flexbox HTML elemanlarını yatay veya dikey olarak düzenlememizi
+                ve hizalamamızı sağlayan tek boyutlu bir CSS yerleşim modelidir.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Bir menüde display: flex ile elemanları
+                yan yana yerleştirip gap ile aralarında boşluk bırakabiliriz.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Grid</h2>
+            <p class="ingilizce">CSS Grid Layout</p>
+            <p class="etiket">Hafta 5</p>
+            <p>
+                CSS Grid HTML elemanlarını satır ve sütunlar halinde
+                düzenlememizi sağlayan iki boyutlu bir CSS yerleşim modelidir.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Bir web sitesindeki kartların
+                üç sütun halinde yerleştirilmesi.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>DOM</h2>
+            <p class="ingilizce">Document Object Model</p>
+            <p class="etiket">Hafta 6</p>
+            <p>
+                DOM HTML belgesinin ağaç yapısında temsil edilmesidir.
+                JavaScript ile sayfadaki elemanlara erişmemizi ve bu elemanlar
+                üzerinde değişiklik yapmamızı sağlar.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Web sayfasındaki başlığın JavaScript
+                kullanılarak sayfa yenilenmeden değiştirilmesi.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>JSON</h2>
+            <p class="ingilizce">JavaScript Object Notation</p>
+            <p class="etiket">Hafta 7</p>
+            <p>
+                JSON verileri saklamak ve farklı sistemler arasında aktarmak
+                için kullanılan metin tabanlı bir veri formatıdır.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Kavramların isimlerini tanımlarını
+                ve örneklerini kavramlar.json dosyasında saklıyorum.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Fetch API</h2>
+            <p class="ingilizce">Fetch API</p>
+            <p class="etiket">Hafta 7</p>
+            <p>
+                Fetch API JavaScript ile HTTP istekleri göndermemizi ve
+                bu isteklere gelen yanıtları işlememizi sağlayan bir arayüzdür.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> fetch('kavramlar.json') ile JSON
+                dosyasına istek göndermek.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Bileşen</h2>
+            <p class="ingilizce">Component</p>
+            <p class="etiket">Hafta 9</p>
+            <p>
+                Bileşen kullanıcı arayüzünün bağımsız ve tekrar kullanılabilir
+                parçalarından her biridir.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Bir web sitesindeki menünün farklı
+                sayfalarda aynı bileşen kullanılarak oluşturulması.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Render</h2>
+            <p class="ingilizce">Rendering</p>
+            <p class="etiket">Hafta 10</p>
+            <p>
+                Render verilerin ve şablonların birleşerek HTML içeriğinin
+                oluşturulması.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> Bir alışveriş sitesindeki ürün
+                bilgilerinden ürün kartlarının oluşması.
+            </p>
+        </article>
+
+        <article class="kart">
+            <h2>Yönlendirme</h2>
+            <p class="ingilizce">Routing</p>
+            <p class="etiket">Hafta 11</p>
+            <p>
+                Routing sunucuya gelen isteklerin adresine ve istek türüne
+                göre ilgili işleme yönlendirilmesini sağlar.
+            </p>
+            <p class="ornek">
+                <strong>Örnek:</strong> /ogrenciler adresine gelen GET
+                isteğinde öğrenci listesinin döndürülmesi.
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <p>16008125024 | Bilgisayar Mühendisliği</p>
+        <p>BMH231 - Web Programlama</p>
+        <p>2026</p>
+    </footer>
+</body>
+
+</html>
