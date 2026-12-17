@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
 }
@@ -60,6 +61,15 @@ button {
 .dugmeler button:first-child {
     background-color: #2563eb;
     color: white;
+}
+
+#durum {
+    text-align: center;
+    color: #334155;
+}
+
+#durum:empty {
+    display: none;
 }
 
 .kartlar {
