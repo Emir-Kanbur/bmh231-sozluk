@@ -56,9 +56,10 @@ button {
     border-radius: 5px;
     padding: 8px 12px;
     font-size: 14px;
+    cursor: pointer;
 }
 
-.dugmeler button:first-child {
+.dugmeler button.aktif {
     background-color: #2563eb;
     color: white;
 }

@@ -1,8 +1,12 @@
 
 let kavramlar = [];
+let seciliHafta = "tumu";
+let veriYuklendi = false;
 
 const kartlar = document.getElementById("kartlar");
 const durum = document.getElementById("durum");
+const arama = document.getElementById("arama");
+const dugmeler = document.querySelectorAll(".dugmeler button");
 
 function kartlariCiz(liste) {
     kartlar.textContent = "";
@@ -13,37 +17,77 @@ function kartlariCiz(liste) {
 
         const baslik = document.createElement("h2");
         baslik.textContent = kavram.terim;
-        kart.appendChild(baslik);
 
         const ingilizce = document.createElement("p");
         ingilizce.className = "ingilizce";
         ingilizce.textContent = kavram.ingilizce;
-        kart.appendChild(ingilizce);
 
         const hafta = document.createElement("p");
         hafta.className = "etiket";
         hafta.textContent = "Hafta " + kavram.hafta;
-        kart.appendChild(hafta);
 
         const tanim = document.createElement("p");
         tanim.textContent = kavram.tanim;
-        kart.appendChild(tanim);
 
         const ornek = document.createElement("p");
         ornek.className = "ornek";
 
         const ornekBaslik = document.createElement("strong");
         ornekBaslik.textContent = "Örnek: ";
-        ornek.appendChild(ornekBaslik);
 
         const ornekMetni = document.createElement("span");
         ornekMetni.textContent = kavram.ornek;
-        ornek.appendChild(ornekMetni);
 
-        kart.appendChild(ornek);
-        kartlar.appendChild(kart);
+        ornek.append(ornekBaslik, ornekMetni);
+
+        kart.append(baslik, ingilizce, hafta, tanim, ornek);
+        kartlar.append(kart);
     });
 }
+
+function filtrele() {
+    if (!veriYuklendi) {
+        return;
+    }
+
+    const aranan = arama.value.trim().toLocaleLowerCase("tr");
+
+    const sonuc = kavramlar.filter(function (kavram) {
+        const terim = kavram.terim.toLocaleLowerCase("tr");
+        const tanim = kavram.tanim.toLocaleLowerCase("tr");
+
+        const aramaUygun = terim.includes(aranan) || tanim.includes(aranan);
+        const haftaUygun = seciliHafta === "tumu" || kavram.hafta === Number(seciliHafta);
+
+        return aramaUygun && haftaUygun;
+    });
+
+    kartlariCiz(sonuc);
+
+    if (sonuc.length === 0) {
+        durum.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        durum.textContent = sonuc.length + " kavram gösteriliyor";
+    }
+}
+
+arama.addEventListener("input", filtrele);
+
+dugmeler.forEach(function (dugme) {
+    dugme.addEventListener("click", function () {
+        seciliHafta = dugme.dataset.hafta;
+
+        dugmeler.forEach(function (digerDugme) {
+            digerDugme.classList.remove("aktif");
+            digerDugme.setAttribute("aria-pressed", "false");
+        });
+
+        dugme.classList.add("aktif");
+        dugme.setAttribute("aria-pressed", "true");
+
+        filtrele();
+    });
+});
 
 async function kavramlariYukle() {
     durum.textContent = "Kavramlar yükleniyor...";
@@ -56,10 +100,11 @@ async function kavramlariYukle() {
         }
 
         kavramlar = await yanit.json();
-        kartlariCiz(kavramlar);
-        durum.textContent = "";
+        veriYuklendi = true;
+        filtrele();
 
     } catch (hata) {
+        veriYuklendi = false;
         console.error(hata);
         durum.textContent = "Kavramlar yüklenirken bir hata oluştu.";
     }
