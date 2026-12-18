@@ -198,5 +198,85 @@
     "hafta": 11,
     "tanim": "Middleware sunucuya gelen isteklerin işlenmesi sırasında araya girerek belirli işlemlerin yapılmasını sağlayan yapıdır.",
     "ornek": "Bir kullanıcının profil sayfasına erişmeden önce giriş yapıp yapmadığının kontrol edilmesi."
+  },
+  {
+    "id": 26,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 12,
+    "tanim": "Verilerin düzenli bir şekilde saklandığı aranabildiği ve güncellenebildiği veri topluluğudur.",
+    "ornek": "BOYSİS'te öğrenci bilgilerinin ve notlarının saklanması"
+  },
+  {
+    "id": 27,
+    "terim": "Veritabanı Yönetim Sistemi",
+    "ingilizce": "Database Management System",
+    "hafta": 12,
+    "tanim": "Veritabanlarının oluşturulmasını ve yönetilmesini sağlayan yazılımdır",
+    "ornek": "SQL Server'da öğrenci bilgilerinin bulunduğu tabloların oluşturulması ve sorgulanması"
+  },
+  {
+    "id": 28,
+    "terim": "İlişkisel Veritabanı",
+    "ingilizce": "Relational Database",
+    "hafta": 12,
+    "tanim": "Verilerin satır ve sütunlardan oluşan tablolarda saklandığı ve tablolar arasında ilişkilerin kurulabildiği veritabanı modelidir",
+    "ornek": "OBS'de öğrenciler ve notlar tablolarının öğrenci numarası üzerinden ilişkilendirilmesi"
+  },
+  {
+    "id": 29,
+    "terim": "Birincil Anahtar",
+    "ingilizce": "Primary Key",
+    "hafta": 12,
+    "tanim": "Tablodaki her kaydın diğer kayıtlardan benzersiz olarak ayırt edilmesini sağlayan bir anahtar türüdür.",
+    "ornek": "Öğrenciler tablosunda öğrenci numarasının birincil anahtar olarak kullanılması."
+  },
+  {
+    "id": 30,
+    "terim": "Yabancı Anahtar",
+    "ingilizce": "Foreign Key",
+    "hafta": 12,
+    "tanim": "Bir tablodaki alanın başka bir tablodaki anahtarı referans almasıyla tablolar arasında ilişki kurulmasını sağlayan anahtardır",
+    "ornek": "Notlar tablosundaki öğrenci numarasının öğrenciler tablosundaki öğrenci numarasını referans alması"
+  },
+  {
+    "id": 31,
+    "terim": "SQL",
+    "ingilizce": "Structured Query Language",
+    "hafta": 12,
+    "tanim": "Verileri sorgulamak eklemek güncellemek ve silmek için kullanılan bir sorgulama dilidir.",
+    "ornek": "SELECT * FROM Ogrenciler sorgusuyla öğrenciler tablosundaki bütün kayıtların listelenmesi"
+  },
+  {
+    "id": 32,
+    "terim": "CRUD",
+    "ingilizce": "Create, Read, Update, Delete",
+    "hafta": 12,
+    "tanim": "Veriler üzerinde gerçekleştirilen oluşturma okuma güncelleme ve silme olmak üzere dört temel işlemi ifade eder.",
+    "ornek": "OBS'de yeni öğrenci eklenmesi, görüntülenmesi, güncellenmesi ve kaydının silinmesi."
+  },
+  {
+    "id": 33,
+    "terim": "NoSQL",
+    "ingilizce": "Not Only SQL",
+    "hafta": 12,
+    "tanim": "Verilerin ilişkisel tablo yapısından farklı olarak belge anahtar-değer veya çizge gibi yapılarda saklanabildiği veritabanlarının genel adıdır.",
+    "ornek": "Alışveriş sitesindeki farklı özelliklere sahip ürünlerin bir veritabanı üzerinde belgeler halinde saklanması"
+  },
+  {
+    "id": 34,
+    "terim": "İşlem",
+    "ingilizce": "Transaction",
+    "hafta": 12,
+    "tanim": "Veritabanında birden fazla işlemin bir bütün olarak gerçekleşmesini sağlar. İşlem tamamlanamazsa yapılan değişiklikler geri alınabilir.",
+    "ornek": "Banka havalesinde paranın bir hesaptan düşülmesi ve diğer hesaba eklenmesinin tek bir işlem olarak gerçekleştirilmesi"
+  },
+  {
+    "id": 35,
+    "terim": "ACID",
+    "ingilizce": "Atomicity, Consistency, Isolation, Durability",
+    "hafta": 12,
+    "tanim": "Veritabanı işlemlerinin güvenilir şekilde gerçekleştirilmesini sağlayan bölünmezlik tutarlılık yalıtım ve kalıcılık özelliklerini ifade eder.",
+    "ornek": "Para gönderme sırasında bağlantı kesilirse yarım kalan işlemin geri alınması."
   }
 ]
